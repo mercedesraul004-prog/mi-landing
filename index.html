@@ -1,0 +1,1336 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AquaCare Pro - Servicios profesionales de mantenimiento, limpieza y reparación de piscinas y jacuzzis. Más de 15 años de experiencia. Servicio 24/7.">
+    <meta name="keywords" content="mantenimiento piscinas, limpieza piscinas, reparación jacuzzi, servicio piscinas, mantenimiento jacuzzi">
+    <meta name="author" content="AquaCare Pro">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="AquaCare Pro - Mantenimiento Profesional de Piscinas y Jacuzzis">
+    <meta property="og:description" content="Servicios especializados de limpieza, reparación y mantenimiento para mantener tu piscina en perfectas condiciones todo el año.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://aquacarepro.es">
+    
+    <title>Mantenimientos & Reparaciones Durán - Mantenimiento Profesional de Piscinas y Jacuzzis</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    
+    <!-- Configuración personalizada de Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#eff6ff',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                        }
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-in-out',
+                        'slide-up': 'slideUp 0.5s ease-out',
+                        'bounce-slow': 'bounce 2s infinite',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* Animaciones personalizadas */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* Scroll suave */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        /* Estilos para el menú móvil */
+        .mobile-menu {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-in-out;
+        }
+        
+        .mobile-menu.active {
+            max-height: 500px;
+        }
+        
+        /* Efectos hover personalizados */
+        .hover-scale {
+            transition: transform 0.3s ease;
+        }
+        
+        .hover-scale:hover {
+            transform: translateY(-5px);
+        }
+        
+        /* Gradientes personalizados */
+        .gradient-blue {
+            background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+        }
+        
+        .gradient-overlay {
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.9) 0%, rgba(29, 78, 216, 0.8) 100%);
+        }
+        
+        /* Estilos para formulario */
+        .form-input {
+            transition: all 0.3s ease;
+        }
+        
+        .form-input:focus {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(59, 130, 246, 0.1);
+        }
+        
+        /* Spinner de carga */
+        .spinner {
+            border: 2px solid #f3f4f6;
+            border-top: 2px solid #3b82f6;
+            border-radius: 50%;
+            width: 20px;
+            height: 20px;
+            animation: spin 1s linear infinite;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        /* Mejoras de accesibilidad */
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+        
+        /* Estilos para impresión */
+        @media print {
+            .no-print { display: none !important; }
+            * { color: black !important; background: white !important; }
+        }
+    </style>
+</head>
+
+<body class="bg-white text-gray-900 font-sans">
+    <!-- Header con navegación principal -->
+    <header class="bg-white shadow-lg sticky top-0 z-50" role="banner">
+        <!-- Barra superior con información de contacto -->
+        <div class="bg-blue-600 text-white py-2">
+            <div class="container mx-auto px-4">
+                <div class="flex justify-center md:justify-end items-center space-x-6 text-sm">
+                    <a href="tel:+34900123456" class="flex items-center space-x-2 hover:text-blue-200 transition-colors" aria-label="Llamar al teléfono de la empresa">
+                        <i data-lucide="phone" class="w-4 h-4"></i>
+                        <span>+34 900 123 456</span>
+                    </a>
+                    <a href="mailto:info@aquacarepro.es" class="flex items-center space-x-2 hover:text-blue-200 transition-colors" aria-label="Enviar email a la empresa">
+                        <i data-lucide="mail" class="w-4 h-4"></i>
+                        <span>info@aquacarepro.es</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navegación principal -->
+        <nav class="container mx-auto px-4 py-4" role="navigation" aria-label="Navegación principal">
+            <div class="flex justify-between items-center">
+                <!-- Logo de la empresa -->
+                <div class="flex items-center">
+                    <h1 class="text-2xl font-bold text-blue-600">
+                        <a href="#home" class="hover:text-blue-700 transition-colors">Mantenimientos & Reparaciones Durán </a>
+                    </h1>
+                </div>
+
+                <!-- Menú de navegación para desktop -->
+                <ul class="hidden md:flex space-x-8" role="menubar">
+                    <li role="none"><a href="#home" class="text-gray-700 hover:text-blue-600 transition-colors font-medium" role="menuitem">Inicio</a></li>
+                    <li role="none"><a href="#services" class="text-gray-700 hover:text-blue-600 transition-colors font-medium" role="menuitem">Servicios</a></li>
+                    <li role="none"><a href="#about" class="text-gray-700 hover:text-blue-600 transition-colors font-medium" role="menuitem">Nosotros</a></li>
+                    <li role="none"><a href="#testimonials" class="text-gray-700 hover:text-blue-600 transition-colors font-medium" role="menuitem">Testimonios</a></li>
+                    <li role="none"><a href="#contact" class="text-gray-700 hover:text-blue-600 transition-colors font-medium" role="menuitem">Contacto</a></li>
+                </ul>
+
+                <!-- Botón CTA para desktop -->
+                <div class="hidden md:block">
+                    <a href="#contact" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition-colors font-medium" role="button">
+                        Solicitar Cotización
+                    </a>
+                </div>
+
+                <!-- Botón del menú hamburguesa para móvil -->
+                <button id="mobile-menu-button" class="md:hidden p-2 rounded-lg hover:bg-gray-100 transition-colors" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+
+            <!-- Menú móvil -->
+            <div id="mobile-menu" class="mobile-menu md:hidden mt-4" role="menu" aria-labelledby="mobile-menu-button">
+                <ul class="flex flex-col space-y-4 pb-4">
+                    <li role="none"><a href="#home" class="block text-gray-700 hover:text-blue-600 transition-colors font-medium py-2" role="menuitem">Inicio</a></li>
+                    <li role="none"><a href="#services" class="block text-gray-700 hover:text-blue-600 transition-colors font-medium py-2" role="menuitem">Servicios</a></li>
+                    <li role="none"><a href="#about" class="block text-gray-700 hover:text-blue-600 transition-colors font-medium py-2" role="menuitem">Nosotros</a></li>
+                    <li role="none"><a href="#testimonials" class="block text-gray-700 hover:text-blue-600 transition-colors font-medium py-2" role="menuitem">Testimonios</a></li>
+                    <li role="none"><a href="#contact" class="block text-gray-700 hover:text-blue-600 transition-colors font-medium py-2" role="menuitem">Contacto</a></li>
+                    <li role="none" class="pt-4">
+                        <a href="#contact" class="block bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition-colors font-medium text-center" role="button">
+                            Solicitar Cotización
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contenido principal de la página -->
+    <main role="main">
+        <!-- Sección Hero - Primera impresión -->
+        <section id="home" class="relative bg-gradient-to-br from-blue-600 via-blue-700 to-blue-800 text-white py-20 lg:py-32 overflow-hidden" aria-labelledby="hero-title">
+            <!-- Imagen de fondo con overlay -->
+            <div class="absolute inset-0 bg-black bg-opacity-40">
+               <img src="https://images.unsplash.com/photo-1604014237744-4d3f0c56b8f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&h=800&q=80" 
+     alt="Jacuzzi minimalista al aire libre con diseño moderno" 
+     class="w-full h-full object-cover">
+
+
+            </div>
+
+            <!-- Elementos decorativos -->
+            <div class="absolute inset-0 gradient-overlay"></div>
+
+            <div class="relative container mx-auto px-4">
+                <div class="max-w-4xl">
+                    <!-- Badge de confianza -->
+                    <div class="inline-flex items-center bg-white/10 backdrop-blur-sm rounded-full px-4 py-2 mb-6">
+                        <span class="text-sm font-medium">✨ Más de 15 años de experiencia</span>
+                    </div>
+
+                    <!-- Título principal -->
+                    <h1 id="hero-title" class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+                        Mantenimiento Profesional de
+                        <span class="text-cyan-300 block">Piscinas y Jacuzzis</span>
+                    </h1>
+
+                    <!-- Subtítulo descriptivo -->
+                    <p class="text-xl md:text-2xl text-blue-100 mb-8 max-w-2xl leading-relaxed">
+                        Servicios especializados de limpieza, reparación y mantenimiento para mantener tu piscina en perfectas condiciones todo el año.
+                    </p>
+
+                    <!-- Lista de beneficios clave -->
+                    <ul class="flex flex-wrap gap-4 mb-10 text-blue-100" role="list">
+                        <li class="flex items-center">
+                            <span class="w-2 h-2 bg-cyan-300 rounded-full mr-3" aria-hidden="true"></span>
+                            Servicio 24/7
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-2 h-2 bg-cyan-300 rounded-full mr-3" aria-hidden="true"></span>
+                            Técnicos certificados
+                        </li>
+                        <li class="flex items-center">
+                            <span class="w-2 h-2 bg-cyan-300 rounded-full mr-3" aria-hidden="true"></span>
+                            Garantía incluida
+                        </li>
+                    </ul>
+
+                    <!-- Botones de acción -->
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#contact" class="inline-flex items-center justify-center bg-cyan-400 text-blue-900 px-8 py-4 rounded-lg font-semibold hover:bg-cyan-300 transition-all duration-300 transform hover:scale-105 shadow-lg" role="button" aria-describedby="cta-description">
+                            Solicitar Cotización Gratuita
+                            <i data-lucide="arrow-right" class="ml-2 w-5 h-5"></i>
+                        </a>
+                        <button class="inline-flex items-center justify-center bg-white/10 backdrop-blur-sm text-white px-8 py-4 rounded-lg font-semibold hover:bg-white/20 transition-all duration-300 border border-white/20" aria-label="Ver video de presentación de nuestros servicios">
+                            <i data-lucide="play" class="mr-2 w-5 h-5"></i>
+                            Ver Video
+                        </button>
+                    </div>
+
+                    <!-- Descripción adicional para accesibilidad -->
+                    <p id="cta-description" class="sr-only">Obtén una cotización gratuita para el mantenimiento de tu piscina o jacuzzi</p>
+                </div>
+            </div>
+
+            <!-- Indicador de scroll -->
+            <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+                <div class="w-6 h-10 border-2 border-white/30 rounded-full flex justify-center">
+                    <div class="w-1 h-3 bg-white/60 rounded-full mt-2 animate-pulse"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de características - Servicios destacados -->
+        <section id="services" class="py-20 bg-gray-50" aria-labelledby="features-title">
+            <div class="container mx-auto px-4">
+                <!-- Encabezado de la sección -->
+                <div class="text-center mb-16">
+                    <h2 id="features-title" class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                        Nuestros Servicios Especializados
+                    </h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                        Ofrecemos soluciones completas para el cuidado y mantenimiento de tu piscina, garantizando agua limpia y sistemas funcionando perfectamente.
+                    </p>
+                </div>
+
+                <!-- Grid de características -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Servicio 1: Limpieza Profunda -->
+                    <article class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover-scale border border-gray-100">
+                        <div class="bg-blue-100 w-16 h-16 rounded-lg flex items-center justify-center mb-6 mx-auto">
+                            <i data-lucide="droplets" class="w-8 h-8 text-blue-600"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4 text-center">Limpieza Profunda</h3>
+                        <p class="text-gray-600 mb-6 text-center leading-relaxed">
+                            Limpieza completa del agua, paredes y sistemas de filtración con productos especializados y técnicas avanzadas.
+                        </p>
+                        <ul class="space-y-2" role="list">
+                            <li class="flex items-center text-sm text-gray-700">
+                                <span class="w-2 h-2 bg-blue-600 rounded-full mr-3 flex-shrink-0"></span>
+                                Agua cristalina
+                            </li>
+                            <li class="flex items-center text-sm text-gray-700">
+                                <span class="w-2 h-2 bg-blue-600 rounded-full mr-3 flex-shrink-0"></span>
+                                Eliminación de algas
+                            </li>
+                            <li class="flex items-center text-sm text-gray-700">
+                                <span class="w-2 h-2 bg-blue-600 rounded-full mr-3 flex-shrink-0"></span>
+                                Balance químico perfecto
+                            </li>
+                        </ul>
+                        <div class="mt-6 text-center">
+                            <a href="#contact" class="inline-flex items-center text-blue-600 hover:text-blue-700 font-medium transition-colors">
+                                Más información
+                                <i data-lucide="chevron-right" class="ml-2 w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Servicio 2: Reparaciones Expertas -->
+                    <article class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover-scale border border-gray-100">
+                        <div class="bg-blue-100 w-16 h-16 rounded-lg flex items-center justify-center mb-6 mx-auto">
+                            <i data-lucide="shield" class="w-8 h-8 text-blue-600"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4 text-center">Reparaciones Expertas</h3>
+                        <p class="text-gray-600 mb-6 text-center leading-relaxed">
+                            Diagnóstico y reparación de bombas, filtros, calentadores y sistemas de automatización con garantía.
+                        </p>
+                        <ul class="space-y-2" role="list">
+                            <li class="flex items-center text-sm text-gray-700">
+                                <span class="w-2 h-2 bg-blue-600 rounded-full mr-3 flex-shrink-0"></span>
+                                Diagnóstico gratuito
+                            </li>
+                            <li class="flex items-center text-sm text-gray-700">
+                                <span class="w-2 h-2 bg-blue-600 rounded-full mr-3 flex-shrink-0"></span>
+                                Repuestos originales
+                            </li>
+                            <li class="flex items-center text-sm text-gray-700">
+                                <span class="w-2 h-2 bg-blue-600 rounded-full mr-3 flex-shrink-0"></span>
+                                Garantía extendida
+                            </li>
+                        </ul>
+                        <div class="mt-6 text-center">
+                            <a href="#contact" class="inline-flex items-center text-blue-600 hover:text-blue-700 font-medium transition-colors">
+                                Más información
+                                <i data-lucide="chevron-right" class="ml-2 w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Servicio 3: Mantenimiento Preventivo -->
+                    <article class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover-scale border border-gray-100">
+                        <div class="bg-blue-100 w-16 h-16 rounded-lg flex items-center justify-center mb-6 mx-auto">
+                            <i data-lucide="clock" class="w-8 h-8 text-blue-600"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4 text-center">Mantenimiento Preventivo</h3>
+                        <p class="text-gray-600 mb-6 text-center leading-relaxed">
+                            Programas de mantenimiento regular para prevenir problemas y extender la vida útil de tu piscina.
+                        </p>
+                        <ul class="space-y-2" role="list">
+                            <li class="flex items-center text-sm text-gray-700">
+                                <span class="w-2 h-2 bg-blue-600 rounded-full mr-3 flex-shrink-0"></span>
+                                Visitas programadas
+                            </li>
+                            <li class="flex items-center text-sm text-gray-700">
+                                <span class="w-2 h-2 bg-blue-600 rounded-full mr-3 flex-shrink-0"></span>
+                                Reportes detallados
+                            </li>
+                            <li class="flex items-center text-sm text-gray-700">
+                                <span class="w-2 h-2 bg-blue-600 rounded-full mr-3 flex-shrink-0"></span>
+                                Ahorro a largo plazo
+                            </li>
+                        </ul>
+                        <div class="mt-6 text-center">
+                            <a href="#contact" class="inline-flex items-center text-blue-600 hover:text-blue-700 font-medium transition-colors">
+                                Más información
+                                <i data-lucide="chevron-right" class="ml-2 w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Servicio 4: Atención Personalizada -->
+                    <article class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover-scale border border-gray-100">
+                        <div class="bg-blue-100 w-16 h-16 rounded-lg flex items-center justify-center mb-6 mx-auto">
+                            <i data-lucide="users" class="w-8 h-8 text-blue-600"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-900 mb-4 text-center">Atención Personalizada</h3>
+                        <p class="text-gray-600 mb-6 text-center leading-relaxed">
+                            Servicio al cliente excepcional con técnicos certificados y atención 24/7 para emergencias.
+                        </p>
+                        <ul class="space-y-2" role="list">
+                            <li class="flex items-center text-sm text-gray-700">
+                                <span class="w-2 h-2 bg-blue-600 rounded-full mr-3 flex-shrink-0"></span>
+                                Soporte 24/7
+                            </li>
+                            <li class="flex items-center text-sm text-gray-700">
+                                <span class="w-2 h-2 bg-blue-600 rounded-full mr-3 flex-shrink-0"></span>
+                                Técnicos certificados
+                            </li>
+                            <li class="flex items-center text-sm text-gray-700">
+                                <span class="w-2 h-2 bg-blue-600 rounded-full mr-3 flex-shrink-0"></span>
+                                Atención inmediata
+                            </li>
+                        </ul>
+                        <div class="mt-6 text-center">
+                            <a href="#contact" class="inline-flex items-center text-blue-600 hover:text-blue-700 font-medium transition-colors">
+                                Más información
+                                <i data-lucide="chevron-right" class="ml-2 w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Llamada a la acción adicional -->
+                <div class="text-center mt-16">
+                    <div class="gradient-blue text-white rounded-2xl p-8 md:p-12">
+                        <h3 class="text-2xl md:text-3xl font-bold mb-4">¿Necesitas una evaluación gratuita?</h3>
+                        <p class="text-blue-100 mb-6 max-w-2xl mx-auto">
+                            Nuestros expertos pueden evaluar el estado de tu piscina y recomendarte el mejor plan de mantenimiento sin costo alguno.
+                        </p>
+                        <a href="#contact" class="inline-flex items-center bg-white text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors" role="button">
+                            Programar Evaluación Gratuita
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección sobre nosotros - Información de la empresa -->
+        <section id="about" class="py-20 bg-white" aria-labelledby="about-title">
+            <div class="container mx-auto px-4">
+                <!-- Encabezado de la sección -->
+                <div class="text-center mb-16">
+                    <h2 id="about-title" class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                        Sobre Mantenimientos & Reparaciones Durán
+                    </h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                        Somos líderes en mantenimiento de piscinas con más de 15 años de experiencia, brindando servicios profesionales y confiables.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                    <!-- Columna izquierda - Contenido textual -->
+                    <div>
+                        <h3 class="text-2xl md:text-3xl font-bold text-gray-900 mb-6">
+                            Tu Socio Confiable en el Cuidado de Piscinas
+                        </h3>
+
+                        <div class="space-y-6 text-gray-600 leading-relaxed">
+                            <p>
+                                En <strong class="text-gray-900">Mantenimientos & Reparaciones Durán</strong>, nos especializamos en brindar servicios integrales de mantenimiento, limpieza y reparación de piscinas y jacuzzis. Nuestro equipo de técnicos certificados cuenta con la experiencia y conocimiento necesario para mantener tu piscina en condiciones óptimas durante todo el año.
+                            </p>
+
+                            <p>
+                                Utilizamos únicamente productos químicos de la más alta calidad y equipos de última tecnología para garantizar resultados excepcionales. Nuestro compromiso es proporcionar un servicio personalizado que se adapte a las necesidades específicas de cada cliente.
+                            </p>
+
+                            <p>
+                                Desde mantenimiento preventivo hasta reparaciones de emergencia, estamos aquí para asegurar que puedas disfrutar de tu piscina sin preocupaciones, sabiendo que está en las mejores manos.
+                            </p>
+                        </div>
+
+                        <!-- Lista de certificaciones -->
+                        <div class="mt-8">
+                            <h4 class="text-lg font-semibold text-gray-900 mb-4">Nuestras Certificaciones y Garantías:</h4>
+                            <ul class="space-y-3" role="list">
+                                <li class="flex items-center text-gray-700">
+                                    <i data-lucide="check-circle" class="w-5 h-5 text-green-600 mr-3 flex-shrink-0"></i>
+                                    Técnicos certificados por NSPF
+                                </li>
+                                <li class="flex items-center text-gray-700">
+                                    <i data-lucide="check-circle" class="w-5 h-5 text-green-600 mr-3 flex-shrink-0"></i>
+                                    Seguros de responsabilidad civil
+                                </li>
+                                <li class="flex items-center text-gray-700">
+                                    <i data-lucide="check-circle" class="w-5 h-5 text-green-600 mr-3 flex-shrink-0"></i>
+                                    Garantía en todos los servicios
+                                </li>
+                                <li class="flex items-center text-gray-700">
+                                    <i data-lucide="check-circle" class="w-5 h-5 text-green-600 mr-3 flex-shrink-0"></i>
+                                    Productos químicos certificados
+                                </li>
+                                <li class="flex items-center text-gray-700">
+                                    <i data-lucide="check-circle" class="w-5 h-5 text-green-600 mr-3 flex-shrink-0"></i>
+                                    Equipos de última tecnología
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Botón de acción -->
+                        <div class="mt-8">
+                            <a href="#contact" class="inline-flex items-center bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors" role="button">
+                                Conoce Más Sobre Nosotros
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Columna derecha - Imagen y estadísticas -->
+                    <div>
+                        <!-- Imagen principal -->
+                        <div class="relative mb-8">
+                            <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80" alt="Equipo profesional de AquaCare Pro realizando mantenimiento de piscina" class="w-full h-80 object-cover rounded-2xl shadow-lg">
+
+                            <!-- Badge de experiencia superpuesto -->
+                            <div class="absolute -bottom-6 -left-6 bg-blue-600 text-white p-6 rounded-xl shadow-lg">
+                                <div class="text-center">
+                                    <div class="text-3xl font-bold">15+</div>
+                                    <div class="text-sm text-blue-100">Años de Experiencia</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Grid de estadísticas -->
+                        <div class="grid grid-cols-2 gap-6 mt-12">
+                            <div class="text-center p-6 bg-gray-50 rounded-xl hover:bg-gray-100 transition-colors">
+                                <div class="bg-blue-100 w-12 h-12 rounded-lg flex items-center justify-center mx-auto mb-3">
+                                    <i data-lucide="clock" class="w-6 h-6 text-blue-600"></i>
+                                </div>
+                                <div class="text-2xl font-bold text-gray-900 mb-1">15+</div>
+                                <div class="text-sm text-gray-600">Años de Experiencia</div>
+                            </div>
+                            <div class="text-center p-6 bg-gray-50 rounded-xl hover:bg-gray-100 transition-colors">
+                                <div class="bg-blue-100 w-12 h-12 rounded-lg flex items-center justify-center mx-auto mb-3">
+                                    <i data-lucide="users" class="w-6 h-6 text-blue-600"></i>
+                                </div>
+                                <div class="text-2xl font-bold text-gray-900 mb-1">500+</div>
+                                <div class="text-sm text-gray-600">Clientes Satisfechos</div>
+                            </div>
+                            <div class="text-center p-6 bg-gray-50 rounded-xl hover:bg-gray-100 transition-colors">
+                                <div class="bg-blue-100 w-12 h-12 rounded-lg flex items-center justify-center mx-auto mb-3">
+                                    <i data-lucide="check-circle" class="w-6 h-6 text-blue-600"></i>
+                                </div>
+                                <div class="text-2xl font-bold text-gray-900 mb-1">1000+</div>
+                                <div class="text-sm text-gray-600">Piscinas Mantenidas</div>
+                            </div>
+                            <div class="text-center p-6 bg-gray-50 rounded-xl hover:bg-gray-100 transition-colors">
+                                <div class="bg-blue-100 w-12 h-12 rounded-lg flex items-center justify-center mx-auto mb-3">
+                                    <i data-lucide="award" class="w-6 h-6 text-blue-600"></i>
+                                </div>
+                                <div class="text-2xl font-bold text-gray-900 mb-1">24/7</div>
+                                <div class="text-sm text-gray-600">Soporte Disponible</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sección de valores de la empresa -->
+                <div class="mt-20 bg-gradient-to-r from-blue-50 to-cyan-50 rounded-2xl p-8 md:p-12">
+                    <h3 class="text-2xl md:text-3xl font-bold text-center text-gray-900 mb-8">Nuestros Valores</h3>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <div class="text-center">
+                            <div class="bg-blue-600 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i data-lucide="award" class="w-7 h-7 text-white"></i>
+                            </div>
+                            <h4 class="text-lg font-semibold text-gray-900 mb-2">Excelencia</h4>
+                            <p class="text-gray-600">
+                                Nos comprometemos a brindar servicios de la más alta calidad en cada proyecto.
+                            </p>
+                        </div>
+
+                        <div class="text-center">
+                            <div class="bg-blue-600 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i data-lucide="users" class="w-7 h-7 text-white"></i>
+                            </div>
+                            <h4 class="text-lg font-semibold text-gray-900 mb-2">Confianza</h4>
+                            <p class="text-gray-600">
+                                Construimos relaciones duraderas basadas en la transparencia y honestidad.
+                            </p>
+                        </div>
+
+                        <div class="text-center">
+                            <div class="bg-blue-600 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i data-lucide="check-circle" class="w-7 h-7 text-white"></i>
+                            </div>
+                            <h4 class="text-lg font-semibold text-gray-900 mb-2">Compromiso</h4>
+                            <p class="text-gray-600">
+                                Estamos dedicados a superar las expectativas de nuestros clientes.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de testimonios - Prueba social -->
+        <section id="testimonials" class="py-20 bg-gradient-to-br from-blue-50 to-cyan-50" aria-labelledby="testimonials-title">
+            <div class="container mx-auto px-4">
+                <!-- Encabezado de la sección -->
+                <div class="text-center mb-16">
+                    <h2 id="testimonials-title" class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                        Lo Que Dicen Nuestros Clientes
+                    </h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                        La satisfacción de nuestros clientes es nuestra mayor recompensa. Descubre por qué confían en nosotros para el cuidado de sus piscinas.
+                    </p>
+                </div>
+
+                <!-- Grid de testimonios -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Testimonio 1 -->
+                    <article class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover-scale border border-gray-100 relative">
+                        <div class="absolute -top-4 -left-4 bg-blue-600 rounded-full p-3">
+                            <i data-lucide="quote" class="w-5 h-5 text-white"></i>
+                        </div>
+
+                        <div class="mb-6">
+                            <div class="flex items-center mb-4" role="img" aria-label="Calificación: 5 de 5 estrellas">
+                                <div class="flex">
+                                    <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                </div>
+                                <span class="ml-2 text-sm text-gray-600">(5/5)</span>
+                            </div>
+
+                            <blockquote class="text-gray-700 leading-relaxed mb-4">
+                                "Mantenimientos & Reparaciones Durán ha transformado completamente el mantenimiento de nuestra piscina. Su equipo es profesional, puntual y siempre deja todo impecable. No podríamos estar más satisfechos con el servicio."
+                            </blockquote>
+
+                            <div class="bg-blue-50 border-l-4 border-blue-600 p-3 rounded">
+                                <p class="text-sm font-medium text-blue-800">💡 Servicio excepcional y profesional</p>
+                            </div>
+                        </div>
+
+                        <footer class="flex items-center">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=80&h=80&q=80" alt="Foto de María González" class="w-12 h-12 rounded-full object-cover mr-4 border-2 border-gray-200">
+                            <div>
+                                <cite class="font-semibold text-gray-900 not-italic">María González</cite>
+                                <p class="text-sm text-gray-600">Propietaria de Casa</p>
+                                <p class="text-xs text-gray-500">📍 Madrid, España</p>
+                            </div>
+                        </footer>
+                    </article>
+
+                    <!-- Testimonio 2 -->
+                    <article class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover-scale border border-gray-100 relative">
+                        <div class="absolute -top-4 -left-4 bg-blue-600 rounded-full p-3">
+                            <i data-lucide="quote" class="w-5 h-5 text-white"></i>
+                        </div>
+
+                        <div class="mb-6">
+                            <div class="flex items-center mb-4" role="img" aria-label="Calificación: 5 de 5 estrellas">
+                                <div class="flex">
+                                    <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                </div>
+                                <span class="ml-2 text-sm text-gray-600">(5/5)</span>
+                            </div>
+
+                            <blockquote class="text-gray-700 leading-relaxed mb-4">
+                                "Llevamos 3 años trabajando con Mantenimientos & Reparaciones Durán para el mantenimiento de las piscinas de nuestro hotel. Su confiabilidad y calidad de servicio son incomparables. Altamente recomendados."
+                            </blockquote>
+
+                            <div class="bg-blue-50 border-l-4 border-blue-600 p-3 rounded">
+                                <p class="text-sm font-medium text-blue-800">💡 3 años de excelente servicio</p>
+                            </div>
+                        </div>
+
+                        <footer class="flex items-center">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=80&h=80&q=80" alt="Foto de Carlos Rodríguez" class="w-12 h-12 rounded-full object-cover mr-4 border-2 border-gray-200">
+                            <div>
+                                <cite class="font-semibold text-gray-900 not-italic">Carlos Rodríguez</cite>
+                                <p class="text-sm text-gray-600">Gerente de Hotel</p>
+                                <p class="text-xs text-gray-500">📍 Barcelona, España</p>
+                            </div>
+                        </footer>
+                    </article>
+
+                    <!-- Testimonio 3 -->
+                    <article class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover-scale border border-gray-100 relative">
+                        <div class="absolute -top-4 -left-4 bg-blue-600 rounded-full p-3">
+                            <i data-lucide="quote" class="w-5 h-5 text-white"></i>
+                        </div>
+
+                        <div class="mb-6">
+                            <div class="flex items-center mb-4" role="img" aria-label="Calificación: 5 de 5 estrellas">
+                                <div class="flex">
+                                    <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                    <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                                </div>
+                                <span class="ml-2 text-sm text-gray-600">(5/5)</span>
+                            </div>
+
+                            <blockquote class="text-gray-700 leading-relaxed mb-4">
+                                "El equipo de Mantenimientos & Reparaciones Durán maneja el mantenimiento de nuestras 4 piscinas comunitarias. Son eficientes, responsables y siempre están disponibles cuando los necesitamos. Excelente relación calidad-precio."
+                            </blockquote>
+
+                            <div class="bg-blue-50 border-l-4 border-blue-600 p-3 rounded">
+                                <p class="text-sm font-medium text-blue-800">💡 Mantenimiento de 4 piscinas comunitarias</p>
+                            </div>
+                        </div>
+
+                        <footer class="flex items-center">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=80&h=80&q=80" alt="Foto de Ana Martínez" class="w-12 h-12 rounded-full object-cover mr-4 border-2 border-gray-200">
+                            <div>
+                                <cite class="font-semibold text-gray-900 not-italic">Ana Martínez</cite>
+                                <p class="text-sm text-gray-600">Administradora de Comunidad</p>
+                                <p class="text-xs text-gray-500">📍 Valencia, España</p>
+                            </div>
+                        </footer>
+                    </article>
+                </div>
+
+                <!-- Estadísticas de satisfacción -->
+                <div class="mt-16 bg-white rounded-2xl p-8 md:p-12 shadow-lg">
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
+                        <div>
+                            <div class="text-3xl md:text-4xl font-bold text-blue-600 mb-2">98%</div>
+                            <div class="text-gray-600">Satisfacción del Cliente</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl md:text-4xl font-bold text-blue-600 mb-2">500+</div>
+                            <div class="text-gray-600">Clientes Felices</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl md:text-4xl font-bold text-blue-600 mb-2">4.9</div>
+                            <div class="text-gray-600">Calificación Promedio</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl md:text-4xl font-bold text-blue-600 mb-2">24/7</div>
+                            <div class="text-gray-600">Soporte Disponible</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Llamada a la acción -->
+                <div class="text-center mt-12">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">¿Listo para unirte a nuestros clientes satisfechos?</h3>
+                    <p class="text-gray-600 mb-6 max-w-2xl mx-auto">
+                        Descubre por qué somos la opción preferida para el mantenimiento de piscinas. Solicita tu cotización gratuita hoy mismo.
+                    </p>
+                    <a href="#contact" class="inline-flex items-center bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors" role="button">
+                        Solicitar Cotización Gratuita
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de contacto - Formulario y datos -->
+        <section id="contact" class="py-20 bg-white" aria-labelledby="contact-title">
+            <div class="container mx-auto px-4">
+                <!-- Encabezado de la sección -->
+                <div class="text-center mb-16">
+                    <h2 id="contact-title" class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                        Contáctanos Hoy Mismo
+                    </h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                        Estamos listos para ayudarte con el mantenimiento de tu piscina. Solicita tu cotización gratuita o programa una evaluación.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                    <!-- Columna izquierda - Información de contacto -->
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-8">Información de Contacto</h3>
+
+                        <!-- Tarjetas de información -->
+                        <div class="space-y-6 mb-8">
+                            <div class="flex items-start p-6 bg-gray-50 rounded-xl hover:bg-gray-100 transition-colors">
+                                <div class="bg-blue-600 p-3 rounded-lg mr-4 flex-shrink-0">
+                                    <i data-lucide="phone" class="w-6 h-6 text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900 mb-2">Teléfono</h4>
+                                    <p class="text-gray-700 mb-1">+1 829-364-2020</p>
+                                    <p class="text-gray-700 mb-1">+1 829-364-2025</p>
+                                    <p class="text-sm text-gray-500 mt-2">Disponible 24/7 para emergencias</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start p-6 bg-gray-50 rounded-xl hover:bg-gray-100 transition-colors">
+                                <div class="bg-blue-600 p-3 rounded-lg mr-4 flex-shrink-0">
+                                    <i data-lucide="mail" class="w-6 h-6 text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900 mb-2">Email</h4>
+                                    <p class="text-gray-700 mb-1">info@aquacarepro.es</p>
+                                    <p class="text-gray-700 mb-1">emergencias@aquacarepro.es</p>
+                                    <p class="text-sm text-gray-500 mt-2">Respuesta en menos de 2 horas</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start p-6 bg-gray-50 rounded-xl hover:bg-gray-100 transition-colors">
+                                <div class="bg-blue-600 p-3 rounded-lg mr-4 flex-shrink-0">
+                                    <i data-lucide="map-pin" class="w-6 h-6 text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900 mb-2">Ubicación</h4>
+                                    <p class="text-gray-700 mb-1">Santo Domingo, Los Alcarrizos</p>
+                                    <p class="text-sm text-gray-500 mt-2">Servicio en todo el pais</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start p-6 bg-gray-50 rounded-xl hover:bg-gray-100 transition-colors">
+                                <div class="bg-blue-600 p-3 rounded-lg mr-4 flex-shrink-0">
+                                    <i data-lucide="clock" class="w-6 h-6 text-white"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900 mb-2">Horarios</h4>
+                                    <p class="text-gray-700 mb-1">Lun-Vie: 8:00 - 20:00</p>
+                                    <p class="text-gray-700 mb-1">Sáb-Dom: 9:00 - 18:00</p>
+                                    <p class="text-sm text-gray-500 mt-2">Emergencias 24/7</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mapa o imagen adicional -->
+                        <div class="bg-gray-100 rounded-xl p-8 text-center">
+                            <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=200&q=80" alt="Mapa de España mostrando nuestras áreas de servicio" class="w-full h-48 object-cover rounded-lg mb-4">
+                            <h4 class="font-semibold text-gray-900 mb-2">Cobertura Nacional</h4>
+                            <p class="text-gray-600">
+                                Brindamos servicios en las principales ciudades de España con técnicos locales especializados.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Columna derecha - Formulario de contacto -->
+                    <div>
+                        <div class="bg-gray-50 rounded-2xl p-8">
+                            <h3 class="text-2xl font-bold text-gray-900 mb-6">Solicita tu Cotización Gratuita</h3>
+
+                            <!-- Mensaje de éxito (inicialmente oculto) -->
+                            <div id="success-message" class="bg-green-50 border border-green-200 rounded-lg p-4 mb-6 hidden">
+                                <div class="flex items-center">
+                                    <i data-lucide="check-circle" class="w-5 h-5 text-green-600 mr-3"></i>
+                                    <div>
+                                        <h4 class="font-semibold text-green-800">¡Mensaje enviado con éxito!</h4>
+                                        <p class="text-green-700 text-sm">
+                                            Nos pondremos en contacto contigo en las próximas 2 horas.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <form id="contact-form" novalidate>
+                                <!-- Campo Nombre -->
+                                <div class="mb-6">
+                                    <label for="name" class="block text-sm font-medium text-gray-700 mb-2">
+                                        Nombre Completo *
+                                    </label>
+                                    <input type="text" id="name" name="name" class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors" placeholder="Tu nombre completo" aria-describedby="name-error" required>
+                                    <p id="name-error" class="mt-2 text-sm text-red-600 hidden" role="alert"></p>
+                                </div>
+
+                                <!-- Campo Email -->
+                                <div class="mb-6">
+                                    <label for="email" class="block text-sm font-medium text-gray-700 mb-2">
+                                        Email *
+                                    </label>
+                                    <input type="email" id="email" name="email" class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors" placeholder="tu@email.com" aria-describedby="email-error" required>
+                                    <p id="email-error" class="mt-2 text-sm text-red-600 hidden" role="alert"></p>
+                                </div>
+
+                                <!-- Campo Teléfono -->
+                                <div class="mb-6">
+                                    <label for="phone" class="block text-sm font-medium text-gray-700 mb-2">
+                                        Teléfono *
+                                    </label>
+                                    <input type="tel" id="phone" name="phone" class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors" placeholder="+1 829-364-2020" aria-describedby="phone-error" required>
+                                    <p id="phone-error" class="mt-2 text-sm text-red-600 hidden" role="alert"></p>
+                                </div>
+
+                                <!-- Campo Servicio -->
+                                <div class="mb-6">
+                                    <label for="service" class="block text-sm font-medium text-gray-700 mb-2">
+                                        Servicio Requerido *
+                                    </label>
+                                    <select id="service" name="service" class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors" aria-describedby="service-error" required>
+                                        <option value="">Selecciona un servicio</option>
+                                        <option value="limpieza">Limpieza y Mantenimiento</option>
+                                        <option value="reparacion">Reparación de Equipos</option>
+                                        <option value="instalacion">Instalación de Sistemas</option>
+                                        <option value="emergencia">Servicio de Emergencia</option>
+                                        <option value="evaluacion">Evaluación Gratuita</option>
+                                    </select>
+                                    <p id="service-error" class="mt-2 text-sm text-red-600 hidden" role="alert"></p>
+                                </div>
+
+                                <!-- Campo Mensaje -->
+                                <div class="mb-6">
+                                    <label for="message" class="block text-sm font-medium text-gray-700 mb-2">
+                                        Mensaje *
+                                    </label>
+                                    <textarea id="message" name="message" rows="4" class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-colors resize-vertical" placeholder="Describe tu piscina, el problema o servicio que necesitas..." aria-describedby="message-error" required></textarea>
+                                    <p id="message-error" class="mt-2 text-sm text-red-600 hidden" role="alert"></p>
+                                </div>
+
+                                <!-- Botón de envío -->
+                                <button type="submit" id="submit-button" class="w-full bg-blue-600 text-white px-8 py-4 rounded-lg font-semibold hover:bg-blue-700 focus:ring-4 focus:ring-blue-200 transition-all duration-300 flex items-center justify-center" aria-describedby="submit-description">
+                                    <span id="button-text">
+                                        <i data-lucide="send" class="mr-2 w-5 h-5"></i>
+                                        Enviar Solicitud
+                                    </span>
+                                    <span id="loading-spinner" class="hidden">
+                                        <div class="spinner mr-3"></div>
+                                        Enviando...
+                                    </span>
+                                </button>
+
+                                <p id="submit-description" class="mt-3 text-sm text-gray-600 text-center">
+                                    * Campos requeridos. Responderemos en menos de 2 horas.
+                                </p>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer con información adicional -->
+    <footer class="bg-gray-900 text-white" role="contentinfo">
+        <!-- Sección principal del footer -->
+        <div class="container mx-auto px-4 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Columna 1 - Información de la empresa -->
+                <div class="lg:col-span-1">
+                    <h3 class="text-2xl font-bold text-white mb-4">AquaCare Pro</h3>
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        Especialistas en mantenimiento y reparación de piscinas y jacuzzis con más de 15 años de experiencia. Tu tranquilidad es nuestra prioridad.
+                    </p>
+
+                    <!-- Información de contacto rápida -->
+                    <div class="space-y-3">
+                        <div class="flex items-center text-gray-300">
+                            <i data-lucide="phone" class="w-4 h-4 mr-3 text-blue-400"></i>
+                            <a href="tel:+34900123456" class="hover:text-white transition-colors" aria-label="Llamar al teléfono principal">
+                                +34 900 123 456
+                            </a>
+                        </div>
+                        <div class="flex items-center text-gray-300">
+                            <i data-lucide="mail" class="w-4 h-4 mr-3 text-blue-400"></i>
+                            <a href="mailto:info@aquacarepro.es" class="hover:text-white transition-colors" aria-label="Enviar email">
+                                info@aquacarepro.es
+                            </a>
+                        </div>
+                        <div class="flex items-start text-gray-300">
+                            <i data-lucide="map-pin" class="w-4 h-4 mr-3 text-blue-400 mt-1 flex-shrink-0"></i>
+                            <span>Servicio en toda España</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna 2 - Enlaces de navegación -->
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Navegación</h4>
+                    <nav aria-label="Enlaces de navegación del footer">
+                        <ul class="space-y-3" role="list">
+                            <li><a href="#home" class="text-gray-300 hover:text-white transition-colors">Inicio</a></li>
+                            <li><a href="#services" class="text-gray-300 hover:text-white transition-colors">Servicios</a></li>
+                            <li><a href="#about" class="text-gray-300 hover:text-white transition-colors">Nosotros</a></li>
+                            <li><a href="#testimonials" class="text-gray-300 hover:text-white transition-colors">Testimonios</a></li>
+                            <li><a href="#contact" class="text-gray-300 hover:text-white transition-colors">Contacto</a></li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <!-- Columna 3 - Servicios -->
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Nuestros Servicios</h4>
+                    <nav aria-label="Enlaces de servicios del footer">
+                        <ul class="space-y-3" role="list">
+                            <li><a href="#services" class="text-gray-300 hover:text-white transition-colors">Limpieza de Piscinas</a></li>
+                            <li><a href="#services" class="text-gray-300 hover:text-white transition-colors">Mantenimiento Preventivo</a></li>
+                            <li><a href="#services" class="text-gray-300 hover:text-white transition-colors">Reparación de Equipos</a></li>
+                            <li><a href="#services" class="text-gray-300 hover:text-white transition-colors">Instalación de Sistemas</a></li>
+                            <li><a href="#services" class="text-gray-300 hover:text-white transition-colors">Servicio de Emergencia</a></li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <!-- Columna 4 - Redes sociales y newsletter -->
+                <div>
+                    <h4 class="text-lg font-semibold text-white mb-4">Síguenos</h4>
+
+                    <!-- Redes sociales -->
+                    <div class="flex space-x-4 mb-6">
+                        <a href="https://facebook.com/aquacarepro" class="bg-gray-800 p-3 rounded-lg hover:bg-blue-600 transition-colors" aria-label="Síguenos en Facebook" target="_blank" rel="noopener noreferrer">
+                            <i data-lucide="facebook" class="w-5 h-5"></i>
+                        </a>
+                        <a href="https://twitter.com/aquacarepro" class="bg-gray-800 p-3 rounded-lg hover:bg-blue-600 transition-colors" aria-label="Síguenos en Twitter" target="_blank" rel="noopener noreferrer">
+                            <i data-lucide="twitter" class="w-5 h-5"></i>
+                        </a>
+                        <a href="https://instagram.com/aquacarepro" class="bg-gray-800 p-3 rounded-lg hover:bg-blue-600 transition-colors" aria-label="Síguenos en Instagram" target="_blank" rel="noopener noreferrer">
+                            <i data-lucide="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a href="https://linkedin.com/company/aquacarepro" class="bg-gray-800 p-3 rounded-lg hover:bg-blue-600 transition-colors" aria-label="Conéctate con nosotros en LinkedIn" target="_blank" rel="noopener noreferrer">
+                            <i data-lucide="linkedin" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+
+                    <!-- Newsletter -->
+                    <div>
+                        <h5 class="text-white font-medium mb-3">Newsletter</h5>
+                        <p class="text-gray-300 text-sm mb-4">Recibe consejos de mantenimiento y ofertas especiales.</p>
+                        <form id="newsletter-form" class="flex flex-col sm:flex-row gap-2">
+                            <input type="email" id="newsletter-email" placeholder="Tu email" class="flex-1 px-4 py-2 bg-gray-800 border border-gray-700 rounded-lg text-white placeholder-gray-400 focus:ring-2 focus:ring-blue-500 focus:border-blue-500" aria-label="Email para newsletter">
+                            <button type="submit" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors font-medium" aria-label="Suscribirse al newsletter">
+                                Suscribir
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Separador -->
+        <div class="border-t border-gray-800"></div>
+
+        <!-- Sección inferior del footer -->
+        <div class="container mx-auto px-4 py-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <!-- Copyright -->
+                <div class="text-gray-400 text-sm mb-4 md:mb-0">
+                    <p>© <span id="current-year"></span> AquaCare Pro. Todos los derechos reservados.</p>
+                </div>
+
+                <!-- Enlaces legales -->
+                <nav aria-label="Enlaces legales">
+                    <ul class="flex flex-wrap justify-center md:justify-end space-x-6 text-sm" role="list">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Política de Privacidad</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Términos de Servicio</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Política de Cookies</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Aviso Legal</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <!-- Certificaciones y badges -->
+            <div class="mt-8 pt-8 border-t border-gray-800">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <div class="flex flex-wrap items-center space-x-6 mb-4 md:mb-0">
+                        <div class="text-sm text-gray-400">🏆 Certificado NSPF</div>
+                        <div class="text-sm text-gray-400">🛡️ Seguro de Responsabilidad Civil</div>
+                        <div class="text-sm text-gray-400">⭐ 4.9/5 Calificación Promedio</div>
+                    </div>
+
+                    <!-- Botón volver arriba -->
+                    <button id="scroll-to-top" class="bg-blue-600 p-3 rounded-full hover:bg-blue-700 transition-colors" aria-label="Volver al inicio de la página">
+                        <i data-lucide="arrow-up" class="w-5 h-5"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript para funcionalidad -->
+    <script>
+        // Inicializar iconos de Lucide
+        lucide.createIcons();
+
+        // Establecer año actual en el footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Funcionalidad del menú móvil
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = mobileMenuButton.querySelector('[data-lucide="menu"]');
+        const closeIcon = mobileMenuButton.querySelector('[data-lucide="x"]');
+
+        mobileMenuButton.addEventListener('click', function() {
+            const isExpanded = mobileMenuButton.getAttribute('aria-expanded') === 'true';
+            
+            // Toggle menú
+            mobileMenu.classList.toggle('active');
+            
+            // Actualizar aria-expanded
+            mobileMenuButton.setAttribute('aria-expanded', !isExpanded);
+            
+            // Cambiar icono
+            if (!isExpanded) {
+                mobileMenuButton.innerHTML = '<i data-lucide="x" class="w-6 h-6"></i>';
+                mobileMenuButton.setAttribute('aria-label', 'Cerrar menú');
+            } else {
+                mobileMenuButton.innerHTML = '<i data-lucide="menu" class="w-6 h-6"></i>';
+                mobileMenuButton.setAttribute('aria-label', 'Abrir menú');
+            }
+            
+            // Reinicializar iconos
+            lucide.createIcons();
+        });
+
+        // Cerrar menú móvil al hacer clic en enlaces
+        const mobileMenuLinks = mobileMenu.querySelectorAll('a');
+        mobileMenuLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                mobileMenu.classList.remove('active');
+                mobileMenuButton.setAttribute('aria-expanded', 'false');
+                mobileMenuButton.innerHTML = '<i data-lucide="menu" class="w-6 h-6"></i>';
+                mobileMenuButton.setAttribute('aria-label', 'Abrir menú');
+                lucide.createIcons();
+            });
+        });
+
+        // Funcionalidad del formulario de contacto
+        const contactForm = document.getElementById('contact-form');
+        const submitButton = document.getElementById('submit-button');
+        const buttonText = document.getElementById('button-text');
+        const loadingSpinner = document.getElementById('loading-spinner');
+        const successMessage = document.getElementById('success-message');
+
+        // Función de validación
+        function validateField(field, errorElement, validationRules) {
+            const value = field.value.trim();
+            let errorMessage = '';
+
+            // Aplicar reglas de validación
+            for (const rule of validationRules) {
+                if (!rule.test(value)) {
+                    errorMessage = rule.message;
+                    break;
+                }
+            }
+
+            // Mostrar/ocultar error
+            if (errorMessage) {
+                field.classList.add('border-red-500', 'bg-red-50');
+                field.classList.remove('border-gray-300');
+                errorElement.textContent = errorMessage;
+                errorElement.classList.remove('hidden');
+                field.setAttribute('aria-invalid', 'true');
+                return false;
+            } else {
+                field.classList.remove('border-red-500', 'bg-red-50');
+                field.classList.add('border-gray-300');
+                errorElement.classList.add('hidden');
+                field.setAttribute('aria-invalid', 'false');
+                return true;
+            }
+        }
+
+        // Reglas de validación
+        const validationRules = {
+            name: [
+                { test: (value) => value.length > 0, message: 'El nombre es requerido' },
+                { test: (value) => value.length >= 2, message: 'El nombre debe tener al menos 2 caracteres' }
+            ],
+            email: [
+                { test: (value) => value.length > 0, message: 'El email es requerido' },
+                { test: (value) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value), message: 'Ingresa un email válido' }
+            ],
+            phone: [
+                { test: (value) => value.length > 0, message: 'El teléfono es requerido' },
+                { test: (value) => /^[+]?[\d\s\-()]{9,}$/.test(value), message: 'Ingresa un teléfono válido' }
+            ],
+            service: [
+                { test: (value) => value.length > 0, message: 'Selecciona un servicio' }
+            ],
+            message: [
+                { test: (value) => value.length > 0, message: 'El mensaje es requerido' },
+                { test: (value) => value.length >= 10, message: 'El mensaje debe tener al menos 10 caracteres' }
+            ]
+        };
+
+        // Validación en tiempo real
+        Object.keys(validationRules).forEach(fieldName => {
+            const field = document.getElementById(fieldName);
+            const errorElement = document.getElementById(`${fieldName}-error`);
+            
+            field.addEventListener('input', function() {
+                validateField(field, errorElement, validationRules[fieldName]);
+            });
+        });
+
+        // Envío del formulario
+        contactForm.addEventListener('submit', async function(e) {
+            e.preventDefault();
+
+            // Validar todos los campos
+            let isValid = true;
+            Object.keys(validationRules).forEach(fieldName => {
+                const field = document.getElementById(fieldName);
+                const errorElement = document.getElementById(`${fieldName}-error`);
+                if (!validateField(field, errorElement, validationRules[fieldName])) {
+                    isValid = false;
+                }
+            });
+
+            if (!isValid) {
+                return;
+            }
+
+            // Mostrar estado de carga
+            submitButton.disabled = true;
+            buttonText.classList.add('hidden');
+            loadingSpinner.classList.remove('hidden');
+
+            try {
+                // Simular envío del formulario (2 segundos)
+                await new Promise(resolve => setTimeout(resolve, 2000));
+
+                // Mostrar mensaje de éxito
+                successMessage.classList.remove('hidden');
+                contactForm.reset();
+
+                // Scroll al mensaje de éxito
+                successMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+                // Ocultar mensaje después de 10 segundos
+                setTimeout(() => {
+                    successMessage.classList.add('hidden');
+                }, 10000);
+
+            } catch (error) {
+                console.error('Error al enviar el formulario:', error);
+                alert('Hubo un error al enviar el formulario. Por favor, inténtalo de nuevo.');
+            } finally {
+                // Restaurar estado del botón
+                submitButton.disabled = false;
+                buttonText.classList.remove('hidden');
+                loadingSpinner.classList.add('hidden');
+            }
+        });
+
+        // Funcionalidad del newsletter
+        const newsletterForm = document.getElementById('newsletter-form');
+        newsletterForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = document.getElementById('newsletter-email').value;
+            
+            if (email && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                alert('¡Gracias por suscribirte a nuestro newsletter!');
+                newsletterForm.reset();
+            } else {
+                alert('Por favor, ingresa un email válido.');
+            }
+        });
+
+        // Botón scroll to top
+        const scrollToTopButton = document.getElementById('scroll-to-top');
+        scrollToTopButton.addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Mostrar/ocultar botón scroll to top
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                scrollToTopButton.style.opacity = '1';
+            } else {
+                scrollToTopButton.style.opacity = '0.7';
+            }
+        });
+
+        // Animaciones al hacer scroll (Intersection Observer)
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in');
+                }
+            });
+        }, observerOptions);
+
+        // Observar elementos para animaciones
+        document.querySelectorAll('section').forEach(section => {
+            observer.observe(section);
+        });
+
+        // Smooth scroll para enlaces internos
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Actualizar navegación activa al hacer scroll
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('nav a[href^="#"]');
+
+        window.addEventListener('scroll', function() {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('text-blue-600');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('text-blue-600');
+                }
+            });
+        });
+
+        // Preloader simple (opcional)
+        window.addEventListener('load', function() {
+            document.body.classList.add('loaded');
+        });
+
+        // Manejo de errores de imágenes
+        document.querySelectorAll('img').forEach(img => {
+            img.addEventListener('error', function() {
+                this.src = 'data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCIgdmlld0JveD0iMCAwIDQwMCAzMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI0MDAiIGhlaWdodD0iMzAwIiBmaWxsPSIjRjNGNEY2Ii8+CjxwYXRoIGQ9Ik0xNzUgMTIwSDIyNVYxODBIMTc1VjEyMFoiIGZpbGw9IiM5Q0EzQUYiLz4KPHBhdGggZD0iTTE1MCAyMTBIMjUwVjIzMEgxNTBWMjEwWiIgZmlsbD0iIzlDQTNBRiIvPgo8L3N2Zz4K';
+                this.alt = 'Imagen no disponible';
+            });
+        });
+
+        console.log('🏊‍♂️ AquaCare Pro - Landing Page cargada correctamente');
+    </script>
+</body>
+</html>
